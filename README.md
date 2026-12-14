@@ -73,3 +73,6 @@ bun run preview
 ```
 
 Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+
+link github: https://github.com/sinhnhatmanhdep-hash/Lab8
+link netlify: https://lab8-rqge.netlify.app/
